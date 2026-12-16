@@ -1,0 +1,26 @@
+{
+  "name": "bikri-bondhu",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bikri Bondhu pilot: Bangla/Banglish sales agent for cake and home food shops (test mode)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9"
+  }
+}
